@@ -1,4 +1,4 @@
-## ### Sitecore Commerce pb Commerce Server
+## Sitecore Commerce pb Commerce Server
 ### Demo Wiki
 
 
