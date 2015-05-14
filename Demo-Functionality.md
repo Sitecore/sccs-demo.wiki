@@ -1,4 +1,3 @@
-# Demo Features
 
 In addition to the functionality and features provided by the Reference Storefront, the demo provides some additional capabilities and scenarios. The following is a breakdown of these demo features, but also includes some of the functionality provided by the Reference Storefront.
 
