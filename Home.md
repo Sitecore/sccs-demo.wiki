@@ -5,5 +5,7 @@ The Sitecore Commerce powered by Commerce Server (SCpbCS) demo is based upon a v
 ##Demo Documentation
 
 [Demo Functionality](Demo-Functionality)
+
 [Scripted Demo Scenarios](Demo-Scenarios)
+
 [Known Issues](Known-Issues)
