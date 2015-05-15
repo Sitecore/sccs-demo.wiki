@@ -25,7 +25,10 @@ In addition to the functionality and features provided by the Reference Storefro
     * Most product data can be managed either in the Content Editor or the Merchandising Manager, but __Relationships__ and __Inventory__ data need to be managed in the Merchandising Manager
 + Inventory stock level is maintained at the product level and is drecremented when an order is completed. If a product reaches the stock-out threshhold, out-of-stock is placed on the details page
     * If an product is out of stock, an option exists to sign-up for a notification for when the product returns in stock
-    * _Note: Email does not send, but you can sign up and show the engagement plan that in progress in the Marketing Control Panel under Engagement Plans -> Commerce Connect_
++ List Price vs Sale Price Display
+    * Ensure _Base Price_ has a higher value than _List Price_
+    * Ensure _OnSale_ is checked
+    * Deselecting _On Sale_ renders the List Price only
 
 ## Login & My Account
 + Register a new user account with an email address and password
@@ -41,4 +44,10 @@ In addition to the functionality and features provided by the Reference Storefro
 + Basic order details are provided along with a printer-friendly view
 
 ## Checkout
++ Complete checkout process, with order confirmation
++ Select delivery options/addresses at the order level or at each individual line-item
++ Select shipping address from the user's Address Book
++ Select different shipping methods
++ Credit Card payment option only
++ Select billing address from user's Address Book
 
