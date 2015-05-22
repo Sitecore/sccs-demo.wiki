@@ -6,3 +6,4 @@ The following is a list of known issues for the demo:
 + __Email Gift Card__ - Error is shown when attempting to email a gift card during the checkout process. Shipping a gift card works like any other product in the basket
 + __Remove Cart Item__ - After a session expires, attempting to remove an item from the basket causes an error. During the same session, adding and removing items works correctly. You may experience this if you use a cart from a previous session
     * Workaround: Open the Customer and Order Manager desktop tool and remove all baskets from the order system
++ __Sequencing Relationship__ - The sequencing of related product (cross and up sell items) does not affect the images on the site
