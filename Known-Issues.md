@@ -8,3 +8,4 @@ The following is a list of known issues for the demo:
     * Workaround: Open the Customer and Order Manager desktop tool and remove all baskets from the order system
 + __Sequencing Relationship__ - The sequencing of related products (cross and up sell items) does not affect the images on the site.
 + __Search Facets__ - In the current version, facets are always visible even if they are not relevant.
++ __Section Headers__ - The section order on the website appears to be randomly changing.
