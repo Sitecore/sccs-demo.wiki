@@ -9,3 +9,4 @@ The following is a list of known issues for the demo:
 + __Sequencing Relationship__ - The sequencing of related products (cross and up sell items) does not affect the images on the site.
 + __Search Facets__ - In the current version, facets are always visible even if they are not relevant.
 + __Section Headers__ - The section order on the website appears to be randomly changing.
++ __URL Aliases__ - The page rendering for an item given a URL alias is wrong.
