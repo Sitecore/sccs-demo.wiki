@@ -55,5 +55,23 @@ In addition to the functionality and features provided by the Reference Storefro
 
 
 ## Personalization
-+ 
++ Product Profiles - There is a product profile in the Marketing Control Panel under _Profiles_. You can use these profile and pattern cards to target specific products or content and allow you to personalize content based on these attributes. Products currently associated to these pattern cards are located in the _Backpacks_ category
+    * Viewing products associated to these profile cards will change the blog post content on the main page
++ "Main Outdoor Activity" - This is an attribute stored in both the Commerce Server and Sitecore Profiles and can be managed in the logged-in user's _My Account_ section
+    * Currently, if you set the outdoor activity to _Climbing_ this will modify the main page banner and change the recommended products based on this setting
+    * Analytics data based on this profile is visible in the Experience Profile
+
+## Discounts / Promotions
++ Backpacker's Discount - A 20% discount has been setup and is applied to any backpack product that is added to the basket
+    * A basket message is applied to the cart line-item
++ Shipping Discount - Free shipping is provided by entering the __SHIP4FREE__ coupon code in the basket
+    * Currently, the only way to see this reflected is on the order confirmation page, where the shipping cost will be $0
+    * Once added, a message will be displayed with the ability to remove the code from the cart
++ 25% off the _Wafflestomper_ - Get a 25% discount on a Wafflestomper crampon
+    * This product page contains a special message showing the discount, because it's targeted to a specific product and not a category of products
+    * A basket message is applied to the cart line-item
++ Changes to these discounts (and their conditions) can be made using the Marketing Manager desktop tool
+    * Make sure to refresh _Other Commerce Caches_ for the Sitecore Commerce tab in the Content Editor after making changes to discounts
+
+
 

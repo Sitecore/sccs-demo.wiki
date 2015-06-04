@@ -7,7 +7,8 @@ The following is a list of known issues for the demo:
 + __Remove Cart Item__ - After a session expires, attempting to remove an item from the basket causes an error. During the same session, adding and removing items works correctly. You may experience this if you use a cart from a previous session.
     * Workaround: Open the Customer and Order Manager desktop tool and remove all baskets from the order system
 + __Sequencing Relationship__ - The sequencing of related products (cross and up sell items) does not affect the images on the site.
-+ __Search Facets__ - In the current version, facets are always visible even if they are not relevant.
-+ __Section Headers__ - The section order on the website appears to be randomly changing.
++ __Search Facets__ - In the current version, facets are always visible even if they are not relevant
++ __Section Headers (Top Categories)__ - The section order on the website appears to be randomly changing
 + __Language Selector__ - Currently an issue with language selection. Not all content has additional language data
++ __Internet Explorer__ - There are some rendering issues with IE. If a second browser session is required use a Chrome Incognito Window
 + ~~__URL Aliases__ - The page rendering for an item given a URL alias is wrong.~~
