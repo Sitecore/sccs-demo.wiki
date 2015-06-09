@@ -9,6 +9,6 @@ The following is a list of known issues for the demo:
 + __Search Facets__ - In the current version, facets are always visible even if they are not relevant
 + __Section Headers (Top Categories)__ - The section order on the website appears to be randomly changing
 + __Language Selector__ - Currently an issue with language selection. Not all content has additional language data
-+ __Internet Explorer__ - There are some rendering issues with IE. If a second browser session is required use a Chrome Incognito Window
++ __Internet Explorer__ - There are some rendering issues with IE. If a second browser session is required use a Chrome Incognito Window. If you install the Desktop Experience feature on the server, IE will render the site correctly. There are still some minor display issues with IE regardless.
 + ~~__URL Aliases__ - The page rendering for an item given a URL alias is wrong.~~
 + ~~__Experience Editor/Home Page__ - On the home, there are controls to personalize on the second tab. Because of an issue with the javascript, you can't access this tab while using the Experience Editor. These need to be accessed and personalized from the Content Editor under Display Details.~~
