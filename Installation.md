@@ -1,8 +1,6 @@
 The following provides details on how to install and configure the demo
 
-## Demo Installation
-
-### Requirements
+## Requirements
 + Sitecore Experience Platform 8.0 rev.150223 (8.0 Update-2) -  [link](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/8_0/Sitecore_Experience_Platform_8_update2.aspx)
 + Sitecore Commerce 8 powered by Commerce Server 8.0.225.0 (8.0 Update-1) - [link](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
   + CommerceServer 11.2.189.0
@@ -10,7 +8,7 @@ The following provides details on how to install and configure the demo
   + Sitecore Commerce Server Connect 8.0 rev. 8.0.225.0
   + Sitecore Merchandising Manager 8.0 rev. 8.0.225.0
 
-### Installation Steps
+## Installation Steps
 1.  Install and configure Commerce Server, including web services
 2.  From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Invventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema channges when prompted
 3.  From the [Orders](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Orders) folder, execute both files on the Commerce Server _transactionsconfig_ database
