@@ -17,10 +17,19 @@ The following provides details on how to install and configure the demo
 6. Install Sitecore Experience Platform
 7. Install Sitecore Commerce Connect
 8. Install Sitecore Commerce Server Connect  
+9. Once Sitecore Commerce Server Connect is installed, some changes need to be made to the site's _Web.config_. The snippets required are located in:
 
+```
+C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config
+```
 
+To help with the merge, there is a command-line tool located in the [Tools](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Tools) folder. This needs to be run at the command-prompt with the following syntax:
 
-Ensure the Sitecore web.config contains the correct Commerce Server _sitename_:
+```
+CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
+```
+10. After the merge, ensure the Sitecore web.config contains the correct Commerce Server _sitename_:
+
 ```xml
 <CommerceServer>
 <application siteName="YourCommerceSitename" debugLevel="Production" />
@@ -32,3 +41,21 @@ Republish the entire site
 Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
 
 
+The following has been added as serialization configuration:
+```xml
+<serialization>
+      <default>
+        <include database="master" path="/sitecore/Commerce/Countries and Geographical Regions"/>
+        <include database="master" path="/sitecore/Commerce/Payment Options"/>
+        <include database="master" path="/sitecore/Commerce/Shipping Options"/>
+        <include database="master" path="/sitecore/content/Storefront"/>
+        <include database="master" path="/sitecore/layout/Layouts"/>
+        <include database="master" path="/sitecore/layout/Renderings/Storefront"/>
+        <include database="master" path="/sitecore/media library/Images/Storefront"/>
+        <include database="master" path="/sitecore/media library/Files/Storefront"/>
+        <include database="master" path="/sitecore/system/Marketing Control Panel/Engagement Plans/CommerceConnect"/>
+        <include database="master" path="/sitecore/system/Marketing Control Panel/Profiles/Product"/>
+        <include database="master" path="/sitecore/templates/Storefront"/>
+      </default>
+</serialization>
+```
