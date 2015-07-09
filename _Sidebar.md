@@ -1,6 +1,6 @@
 ##Documentation
 
-[Home](/)
+[Home](Home)
 
 [Installation](Installation)
 
