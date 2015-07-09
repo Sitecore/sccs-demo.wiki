@@ -29,8 +29,8 @@ To help with the merge, there is a command-line tool located in the [Tools](http
 CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
 ```
 
-10. Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog. If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree.
-11. Install the _Adventure Works Images.zip_ file using the installation wizard. This file is found with Reference Storefront download.
+10. Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree
+11. Install the _Adventure Works Images.zip_ file using the installation wizard. This file is found with Reference Storefront download
 12. Navigate to _http://<your site>/sitecore/admin/UpdateInstallationWizard.aspx_ and install:
     -   Sitecore.Reference.Storefront.Common.8.0.122.0.update
     -   Sitecore.Reference.Storefront.Powered.by.CommerceServer.8.0.122.0.update
@@ -48,16 +48,43 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 ...
 ```
 
-15. Do a full republish the entire site
+15. Do a full republish the entire site.
 16. Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
-17. 
 
-Verify that site node in _Reference.Storefront.config_ has the correct hostname based on your Sitecore instance. The file is located [here](https://github.com/Sitecore/sccs-demo/blob/master/CS/CSF/App_Config/Include/Reference.Storefront/Reference.Storefront.config).
+##  Deploying the Demo Source
+1.  Download the source from _Releases_ [here](https://github.com/Sitecore/sccs-demo/releases)
+2. Extract the solution locally
+3. Copy _Sitecore.Commerce.Connect.CommerceServer.dll_ and _Sitecore.Commerce.dll_ from the Sitecore instance bin folder to your local solution <demosource>\Lib
+4. Copy all Sitecore dlls from the Sitecore instance bin folder (Sitecore.*.dll) to your local solution <demosource>\Lib\Sitecore
+5. Edit the publish profiles to ensure the publish URL is correct, based on the Sitecore instance hostname. Publish profiles are located here:
+    - \CS\CSF\Properties\PublishProfiles\Commerce.Storefront.pubxml
+    - \Common\CommonSettings\Properties\PublishProfiles\Common.Settings.pubxml
 
+```xml
+...
+<publishUrl>http://csdemo/</publishUrl>
+...
+```
 
+6. Verify that _site_ node in _\CS\CSF\App_Config\Include\Reference.Storefront\Reference.Storefront.config_ has the correct hostname based on your Sitecore instance
+7. The Sitecore instance needs to be updated with the content items in this solution. Update the serialization config file located here:
+    - \CS\CSF\App_Config\Include\csdemo.serialization.config
+Ensure that the serialization folder is correct for your local solution:
 
+```xml
+...
+<settings>
+  <setting name="SerializationFolder">
+    <patch:attribute name="value">C:\path\to\demo\source\items</patch:attribute>
+  </setting>
+</settings>
+...
+```
 
-The following has been added as serialization configuration:
+8. If the serialization changes have been deployed, go to _http://<sitecore_instance>/sitecore/admin/serialization.aspx_ and select _core_ and _master_ databases and click _Update databases_. This will update Sitecore with the items on disk. If the filesystem needs to be updated with the pre-configured Sitecore Items, use _Serialize Pre-configured_ on the serialization page. This will overwrite any serialized items on disk.
+
+The following items have been added as serialization configuration:
+
 ```xml
 <serialization>
       <default>
@@ -75,3 +102,5 @@ The following has been added as serialization configuration:
       </default>
 </serialization>
 ```
+
+Serialization events have been enabled in the solution and will serialize items that are changed if you require source control for items. Events can be commented out if they are not required.
