@@ -1,5 +1,7 @@
 ##Documentation
 
+[Home](/)
+
 [Installation](Installation)
 
 [Demo Functionality](Demo-Functionality)
