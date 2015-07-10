@@ -61,8 +61,8 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Download the source from _Releases_ [here](https://github.com/Sitecore/sccs-demo/releases)
 * Extract the solution locally
-* Copy _Sitecore.Commerce.Connect.CommerceServer.dll_ and _Sitecore.Commerce.dll_ from the Sitecore instance bin folder to your local solution in the _\demosource\Lib_ folder
-* Copy all Sitecore dlls from the Sitecore instance bin folder (Sitecore.*.dll) to your local solution in the _\demosource\Lib\Sitecore_ folder
+* Copy _Sitecore.Commerce.Connect.CommerceServer.dll_ and _Sitecore.Commerce.dll_ from the Sitecore instance bin folder to your local solution in the `\demosource\Lib` folder
+* Copy all Sitecore dlls from the Sitecore instance bin folder (Sitecore.*.dll) to your local solution in the `\demosource\Lib\Sitecore` folder
 * Edit the publish profiles to ensure the publish URL is correct, based on the Sitecore instance hostname. 
 
 ```xml
@@ -72,12 +72,12 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 ```
 
 * Publish profiles are located here:
-    - \CS\CSF\Properties\PublishProfiles\Commerce.Storefront.pubxml
-    - \Common\CommonSettings\Properties\PublishProfiles\Common.Settings.pubxml
+    - `\CS\CSF\Properties\PublishProfiles\Commerce.Storefront.pubxml`
+    - `\Common\CommonSettings\Properties\PublishProfiles\Common.Settings.pubxml`
 
-* Verify that the _site_ node in _\CS\CSF\App_Config\Include\Reference.Storefront\Reference.Storefront.config_ has the correct hostname based on your Sitecore instance
+* Verify that the _site_ node in `\CS\CSF\App_Config\Include\Reference.Storefront\Reference.Storefront.config` has the correct hostname based on your Sitecore instance
 * The Sitecore instance needs to be updated with the content items in this solution. Update the serialization config file located here:
-    - \CS\CSF\App_Config\Include\csdemo.serialization.config
+    - `\CS\CSF\App_Config\Include\csdemo.serialization.config`
 
   Ensure that the serialization folder is correct for your local solution:
 
