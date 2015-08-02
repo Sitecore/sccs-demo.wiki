@@ -4,15 +4,19 @@ The following provides details on how to install and configure the demo
 
 + Sitecore Experience Platform 8.0 rev.150427 (8.0 Update-3) -  [link](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/8_0/Sitecore_Experience_Platform_80_Update3.aspx)
 + Sitecore Commerce 8 powered by Commerce Server 8.0.225.0 - [link](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8.aspx)
-+ The specific version numbers required are as follows:
++ The specific Commerce-related version numbers required are as follows:
   + CommerceServer 11.2.175.0
   + Sitecore Commerce Connect 8.0 rev. 150105
   + Sitecore Commerce Server Connect 8.0 rev. 8.0.211.0
   + Sitecore Merchandising Manager 8.0 rev. 8.0.211.0
++ MongoDB Database 2.6.x - [link](https://www.mongodb.org/downloads#previous)
 
 ## Installation Steps
 
 * Install and configure Commerce Server, including web services. This means running the PuP Tool to deploy a default Commerce Server site/application. For details on installing and configuring Commerce Server, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
+
+* Install and configure Sitecore Experience Platform, including MongoDB for the Experience Database
+  + Details on how to install MongoDB on Windows is located [here](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
 
 * From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Invventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema channges when prompted
 
