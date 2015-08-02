@@ -1,6 +1,6 @@
 The following provides details on how to install and configure the demo
 
-## Requirements to run Demo
+## Requirements
 
 + Sitecore Experience Platform 8.0 rev.150427 (8.0 Update-3) -  [link](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/8_0/Sitecore_Experience_Platform_80_Update3.aspx)
 + Sitecore Commerce 8 powered by Commerce Server 8.0.225.0 - [link](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8.aspx)
