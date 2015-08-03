@@ -26,9 +26,9 @@ The following provides details on how to install and configure the demo
 * Install and configure Sitecore Experience Platform, including MongoDB for the Experience Database
   + Details on how to install MongoDB on Windows is located [here](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
 
-* Install Sitecore Commerce Connect
+* Install Sitecore Commerce Connect using the _Installation Wizard_ from the Sitecore Desktop 
 
-* Install Sitecore Commerce Server Connect  
+* Install Sitecore Commerce Server Connect using the _updateinstallationwizard.aspx_ admin page
 
 * Once Sitecore Commerce Server Connect is installed, some changes need to be made to the site's _Web.config_. The snippets required are located in: `C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config`. To help with the merge, there is a command-line tool located in the [Tools](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Tools) folder. This needs to be run at the command-prompt with the following syntax:
 ```
