@@ -8,7 +8,7 @@ The following provides details on how to install and configure the demo
   + CommerceServer 11.2.175.0
   + Sitecore Commerce Connect 8.0 rev. 150105
   + Sitecore Commerce Server Connect 8.0 rev. 8.0.211.0
-  + Sitecore Merchandising Manager 8.0 rev. 8.0.211.0
+  + Sitecore Merchandising Manager 8.0 rev. 8.0.216.0
 + MongoDB Database 2.6.x - [link](https://www.mongodb.org/downloads#previous)
 
 ## Installation Steps
