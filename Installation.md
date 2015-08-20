@@ -45,7 +45,7 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree
 
-* Open the following file: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the _hostname_ attribute has the correct based on the instance
+* Open the following file: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the _hostname_ attribute has the correct value based on the instance
 
 * **Note**: If an error regarding encryption keys is raised, simply comment out the keys in the web.config. This is appropriate for development, but production installs should follow the keys setup in the Deployment Guide
 
