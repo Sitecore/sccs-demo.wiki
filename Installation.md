@@ -59,6 +59,8 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.Commerce.Storefront.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
 ```
 
+* _Note_: If an "invalid sitename" error is raised after this latest merge, simply change your sitename in the web.config
+
 * Do a full republish the entire site.
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
