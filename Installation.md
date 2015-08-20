@@ -35,7 +35,7 @@ The following provides details on how to install and configure the demo
 CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
 ```
 
-* After the merge, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool in Step 1:
+* After the merge, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
 
 ```xml
 <CommerceServer>
@@ -45,7 +45,9 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree
 
-* _Note_: If an error regarding encryption keys is raised, simply comment out the keys in the web.config. This is appropriate for development, but production installs should follow the keys setup in the Deployment Guide
+* Open the following file: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the _hostname_ attribute has the correct based on the instance
+
+* **Note**: If an error regarding encryption keys is raised, simply comment out the keys in the web.config. This is appropriate for development, but production installs should follow the keys setup in the Deployment Guide
 
 * Install the _Adventure Works Images.zip_ file using the installation wizard. This file is found with Reference Storefront download
 
@@ -59,7 +61,7 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.Commerce.Storefront.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
 ```
 
-* _Note_: If an "invalid sitename" error is raised after this latest merge, simply change your sitename in the web.config
+* **Note**: If an "invalid sitename" error is raised after this latest merge, simply change your sitename in the web.config
 
 * Do a full republish the entire site.
 
