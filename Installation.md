@@ -47,7 +47,7 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Open the following file: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the _hostname_ attribute has the correct value based on the instance
 
-* **Note**: If an error regarding encryption keys is raised, simply comment out the keys in the web.config. This is appropriate for development, but production installs should follow the keys setup in the Deployment Guide
+* If an error regarding encryption keys is raised, follow the instructions in the [Deployment Guide](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx) for configuring encryption keys for profile system data (section 8.3)
 
 * Install the _Adventure Works Images.zip_ file using the installation wizard. This file is found with Reference Storefront download
 
