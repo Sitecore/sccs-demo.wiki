@@ -65,6 +65,10 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * **Note**: After this merge, remove any extra Profile encryption keys that were added as a result of the merge
 
+* In the Sitecore Content Editor, open `/sitecore/content/Storefront/Home/Product Catalog` and make sure the category datasource is pointing to the correct Departments category in the Commerce Catalog
+
+* Open the Reference Storefront configuration located here: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config and ensure the hostname in the site config matches the hostname for your instance
+
 * Do a full republish the entire site.
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
