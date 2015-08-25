@@ -67,7 +67,7 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * In the Sitecore Content Editor, open `/sitecore/content/Storefront/Home/Product Catalog` and make sure the category datasource is pointing to the correct Departments category in the Commerce Catalog
 
-* Open the Reference Storefront configuration located here: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config and ensure the hostname in the site config matches the hostname for your instance
+* Open the Reference Storefront configuration located here: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the hostname in the site config matches the hostname for your instance
 
 * Do a full republish the entire site.
 
