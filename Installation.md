@@ -63,6 +63,8 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * **Note**: If an "invalid sitename" error is raised after this latest merge, simply change your sitename in the web.config
 
+* **Note**: After this merge, remove any extra Profile encryption keys that were added as a result of the merge
+
 * Do a full republish the entire site.
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
