@@ -73,6 +73,8 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
 
+* **Note**: If browsing to a catalog or product page throws a null reference exception at this point, make sure the storefront's home node (`/sitecore/content/Storefront/Home`) does not have any invalid/broken links to items in the media library. Verify the _Catalogs_ field for broken links as well
+
 ##  Deploying the Demo Source
 
 * Download the source from _Releases_ [here](https://github.com/Sitecore/sccs-demo/releases)
