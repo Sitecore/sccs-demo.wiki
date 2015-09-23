@@ -137,5 +137,3 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 ```
 
 * Serialization events have been enabled in the solution and will serialize items that are changed if you require source control for items. Events can be commented out if they are not required. These events are located in the same configuration file.
-
-* 
