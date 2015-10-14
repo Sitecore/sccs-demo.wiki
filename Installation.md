@@ -15,6 +15,8 @@ The following provides details on how to install and configure the demo
 
 * Install and configure Commerce Server, including web services. This means running the PuP Tool to deploy a default Commerce Server site/application. For details on installing and configuring Commerce Server, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
 
+  - Use the following PuP file located in the Database folder, [here](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/pup)
+
 * From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Invventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema channges when prompted
 
 * From the [Orders](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Orders) folder, execute both files on the Commerce Server _transactionsconfig_ database
