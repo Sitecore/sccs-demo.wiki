@@ -35,6 +35,16 @@ The following provides details on how to install and configure the demo
 CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
 ```
 
+* **Note**: If after the merge, you receive a web.config error that the size of the config file is too large, you will need to update the max size in the registry:
+
+  - In REGEDIT, navigate to _HKLM \Software\Microsoft\InetStp_
+  - Add a new Key named _Configuration_
+  - Add a new DWORD for _MaxWebConfigFileSizeInKB_, and set the value in KB (use 300KB)
+  - Restart the app pool
+  - Details here https://support.microsoft.com/en-us/kb/954864
+
+* **Note**: If an error regarding encryption keys is raised, follow the instructions in the [Deployment Guide](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx) for configuring encryption keys for profile system data (section 8.3)
+
 * Install the Reference Storefront packages. Navigate to _http://<your site>/sitecore/admin/UpdateInstallationWizard.aspx_ and install:
     -   Sitecore.Reference.Storefront.Common.8.0.122.0.update
     -   Sitecore.Reference.Storefront.Powered.by.CommerceServer.8.0.122.0.update
@@ -52,16 +62,6 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 <application siteName="YourCommerceSitename" debugLevel="Production" />
 ...
 ```
-
-* **Note**: If after the merge, you receive a web.config error that the size of the config file is too large, you will need to update the max size in the registry:
-
-  - In REGEDIT, navigate to _HKLM \Software\Microsoft\InetStp_
-  - Add a new Key named _Configuration_
-  - Add a new DWORD for _MaxWebConfigFileSizeInKB_, and set the value in KB (use 300KB)
-  - Restart the app pool
-  - Details here https://support.microsoft.com/en-us/kb/954864
-
-* **Note**: If an error regarding encryption keys is raised, follow the instructions in the [Deployment Guide](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx) for configuring encryption keys for profile system data (section 8.3)
 
 * Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree
 
