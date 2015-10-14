@@ -35,7 +35,17 @@ The following provides details on how to install and configure the demo
 CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
 ```
 
-* After the merge, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
+* Install the Reference Storefront packages. Navigate to _http://<your site>/sitecore/admin/UpdateInstallationWizard.aspx_ and install:
+    -   Sitecore.Reference.Storefront.Common.8.0.122.0.update
+    -   Sitecore.Reference.Storefront.Powered.by.CommerceServer.8.0.122.0.update
+
+* Run _CSSiteCoreWebConfigMerger_ one more time to merge the Reference Storefront configuration changes into the web.config. Use the following syntax on the command-line:
+
+```
+CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.Commerce.Storefront.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
+```
+
+* After the final merge, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
 
 ```xml
 <CommerceServer>
@@ -55,29 +65,13 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree
 
-* Open the following file: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the _hostname_ attribute has the correct value based on the instance
-
 * Install the _Adventure Works Images.zip_ file using the installation wizard. This file is found with Reference Storefront download
-
-* Navigate to _http://<your site>/sitecore/admin/UpdateInstallationWizard.aspx_ and install:
-    -   Sitecore.Reference.Storefront.Common.8.0.122.0.update
-    -   Sitecore.Reference.Storefront.Powered.by.CommerceServer.8.0.122.0.update
-
-* Run _CSSiteCoreWebConfigMerger_ one more time to merge the Reference Storefront configuration changes into the web.config. Use the following syntax on the command-line:
-
-```
-CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.Commerce.Storefront.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
-```
-
-* **Note**: If an "invalid sitename" error is raised after this latest merge, simply change your sitename in the web.config
-
-* **Note**: After this merge, remove any extra Profile encryption keys that were added as a result of the merge
 
 * In the Sitecore Content Editor, open `/sitecore/content/Storefront/Home/Product Catalog` and make sure the category datasource is pointing to the correct Departments category in the Commerce Catalog
 
 * Open the Reference Storefront configuration located here: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the hostname in the site config matches the hostname for your instance
 
-* Do a full republish the entire site.
+* Do a full republish of the entire site.
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
 
