@@ -11,53 +11,35 @@ The following provides details on how to install and configure the demo
   + Sitecore Merchandising Manager 8.0 rev. 8.0.216.0
 + MongoDB Database 2.6.x - [link](https://www.mongodb.org/downloads#previous)
 
-## Installation Steps
+## Prerequisite Steps
 
-* Install and configure Commerce Server, including web services. This means running the PuP Tool to deploy a default Commerce Server site/application. For details on installing and configuring Commerce Server, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
+* Install and configure the Sitecore instance, including MongoDB
 
-  - Use the following PuP file located in the Database folder, [here](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/pup)
+* Install and configure Sitecore Commerce pb Commerce Server
 
-* From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Invventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema channges when prompted
+  - For details on installing and configuring Commerce Server, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
+  
+* Install and configure the Reference Storefront
 
-* From the [Orders](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Orders) folder, execute both files on the Commerce Server _transactionsconfig_ database
+  - For details on installing and configuring the Reference Storefront, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
 
-* From the [Profiles](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Profiles) folder, execute _AdjustSchema.sql_ on the Commerce Server _profiles_ database
+* From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Inventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema channges when prompted
 
-* From the [Profiles](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Profiles) folder, import _Schema.xml_ using the Commerce Server Manager tool. Access the Commerce Server Manager from the Start Menu
+## Demo Installation with Sitecore Package
 
-* Install and configure Sitecore Experience Platform, including MongoDB for the Experience Database
-  + Details on how to install MongoDB on Windows is located [here](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
+* Once the previous steps are completed and you can confirm that the Reference Storefront loads and functions correctly, proceed with the installation of the demo package
 
-* Install Sitecore Commerce Connect using the _Installation Wizard_ from the Sitecore Desktop 
+* Complete the following 3 steps again, using the files indicated:
 
-* Install Sitecore Commerce Server Connect using the _updateinstallationwizard.aspx_ admin page
+  - From the [Orders](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Orders) folder, execute both files on the Commerce Server _transactionsconfig_ database
 
-* Once Sitecore Commerce Server Connect is installed, some changes need to be made to the site's _Web.config_. The snippets required are located in: `C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config`. To help with the merge, there is a command-line tool located in the [Tools](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Tools) folder. This needs to be run at the command-prompt with the following syntax:
-```
-CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.CommerceServer.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
-```
+  - From the [Profiles](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Profiles) folder, execute _AdjustSchema.sql_ on the Commerce Server _profiles_ database
 
-* **Note**: If after the merge, you receive a web.config error that the size of the config file is too large, you will need to update the max size in the registry:
+  - From the [Profiles](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Profiles) folder, import _Schema.xml_ using the Commerce Server Manager tool. Access the Commerce Server Manager from the Start Menu
 
-  - In REGEDIT, navigate to _HKLM \Software\Microsoft\InetStp_
-  - Add a new Key named _Configuration_
-  - Add a new DWORD for _MaxWebConfigFileSizeInKB_, and set the value in KB (use 300KB)
-  - Restart the app pool
-  - Details here https://support.microsoft.com/en-us/kb/954864
+* Using the Sitecore Installation Wizard, install _CS.Demo.Package-V1.1.zip_. This file is located in the Releases [section](https://github.com/Sitecore/sccs-demo/releases)
 
-* **Note**: If an error regarding encryption keys is raised, follow the instructions in the [Deployment Guide](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx) for configuring encryption keys for profile system data (section 8.3)
-
-* Install the Reference Storefront packages. Navigate to _http://<your site>/sitecore/admin/UpdateInstallationWizard.aspx_ and install:
-    -   Sitecore.Reference.Storefront.Common.8.0.122.0.update
-    -   Sitecore.Reference.Storefront.Powered.by.CommerceServer.8.0.122.0.update
-
-* Run _CSSiteCoreWebConfigMerger_ one more time to merge the Reference Storefront configuration changes into the web.config. Use the following syntax on the command-line:
-
-```
-CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Website\MergeFiles\Merge.Commerce.Storefront.config" destinationfile="C:\<wwwroot>\<sitecore-instance>\Website\web.config"
-```
-
-* After the final merge, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
+* Once the Installation Wizard completes, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
 
 ```xml
 <CommerceServer>
@@ -65,21 +47,13 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 ...
 ```
 
-* Open the Content Editor and make sure the _Sitecore Commerce_ node is visible in the content tree and that you can view the products in the catalog If the catalog is not displayed, select the catalog on the _Catalogs_ item. Collapse and re-open the parent node to refresh the tree
-
-* Install the _Adventure Works Images.zip_ file using the installation wizard. This file is found with Reference Storefront download
-
-* In the Sitecore Content Editor, open `/sitecore/content/Storefront/Home/Product Catalog` and make sure the category datasource is pointing to the correct Departments category in the Commerce Catalog
-
-* Open the Reference Storefront configuration located here: `C:\<wwwroot>\<sitecore-instance>\Website\App_Config\Include\Reference.Storefront\Reference.Storefront.config` and ensure the hostname in the site config matches the hostname for your instance
+* Also ensure the Sitecore _Web.config_ contains the right path to the profile encryption keys stored in the registry. This would have been done as part of the Commerce Server installation
 
 * Do a full republish of the entire site.
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
 
-* **Note**: If browsing to a catalog or product page throws a null reference exception at this point, make sure the storefront's home node (`/sitecore/content/Storefront/Home`) does not have any invalid/broken links to items in the media library. Verify the _Catalogs_ field for broken links as well
-
-##  Deploying the Demo Source
+##  Using the Demo Source
 
 * Download the source from _Releases_ [here](https://github.com/Sitecore/sccs-demo/releases)
 
@@ -103,41 +77,6 @@ CSSiteCoreWebConfigMerger.exe inputfile="C:\<wwwroot>\<sitecore-instance>\Websit
 
 * Verify that the _site_ node in `\CS\CSF\App_Config\Include\Reference.Storefront\Reference.Storefront.config` has the correct hostname based on your Sitecore instance
 
-* The Sitecore instance needs to be updated with the content items in this solution. Update the serialization config file located here:
-    - `\CS\CSF\App_Config\Include\csdemo.serialization.config`
+* Use Visual Studio's Web Publish functionality to deploy the necessary files to the Sitecore instance on disk
 
-  Ensure that the serialization folder is correct for your local solution:
-
-```xml
-...
-<settings>
-  <setting name="SerializationFolder">
-    <patch:attribute name="value">C:\path\to\demo\source\items</patch:attribute>
-  </setting>
-</settings>
-...
-```
-
-* If the serialization config changes have been deployed, go to _http://sitecore_instance/sitecore/admin/serialization.aspx_ and select _core_ and _master_ databases and click _Update databases_. This will update Sitecore with the items on disk. If the filesystem needs to be updated with the pre-configured Sitecore Items, use _Serialize Pre-configured_ on the serialization page. This will overwrite any serialized items in the solution on disk.
-
-  The following items have been added as serialization configuration:
-
-```xml
-<serialization>
-      <default>
-        <include database="master" path="/sitecore/Commerce/Countries and Geographical Regions"/>
-        <include database="master" path="/sitecore/Commerce/Payment Options"/>
-        <include database="master" path="/sitecore/Commerce/Shipping Options"/>
-        <include database="master" path="/sitecore/content/Storefront"/>
-        <include database="master" path="/sitecore/layout/Layouts"/>
-        <include database="master" path="/sitecore/layout/Renderings/Storefront"/>
-        <include database="master" path="/sitecore/media library/Images/Storefront"/>
-        <include database="master" path="/sitecore/media library/Files/Storefront"/>
-        <include database="master" path="/sitecore/system/Marketing Control Panel/Engagement Plans/CommerceConnect"/>
-        <include database="master" path="/sitecore/system/Marketing Control Panel/Profiles/Product"/>
-        <include database="master" path="/sitecore/templates/Storefront"/>
-      </default>
-</serialization>
-```
-
-* Serialization events have been enabled in the solution and will serialize items that are changed if you require source control for items. Events can be commented out if they are not required. These events are located in the same configuration file.
+* To streamline the install process of this code, item serialization has been removed from the solution. All Sitecore items require for the demo to work have been included in the Installation Package installed above
