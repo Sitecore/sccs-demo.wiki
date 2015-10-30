@@ -23,20 +23,20 @@ The following provides details on how to install and configure the demo
 
   - For details on installing and configuring the Reference Storefront, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
 
-* From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Inventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema channges when prompted
+* From the [Catalog](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Catalog) folder, import _Catalog.xml_ and _Inventory.xml_ using the Commerce Server Catalog Manager. Make sure to Import Schema changes when prompted
 
 ## Demo Installation with Sitecore Package
 
 * Once the previous steps are completed and you can confirm that the Reference Storefront loads and functions correctly, proceed with the installation of the demo package
 
-* Complete the following 3 steps again, using the files indicated:
-
-  - From the [Orders](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Orders) folder, execute both files on the Commerce Server _transactionsconfig_ database
+* Complete the following 2 steps again, using the files indicated:
 
   - From the [Profiles](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Profiles) folder, execute _AdjustSchema.sql_ on the Commerce Server _profiles_ database
 
   - From the [Profiles](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Profiles) folder, import _Schema.xml_ using the Commerce Server Manager tool. Access the Commerce Server Manager from the Start Menu
 
+* If you'd like to use the discount/promotions scenarios created for the demo, use [MarketingData.xml](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Marketing) and import using the command line tool located [here](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Tools)
+ 
 * Using the Sitecore Installation Wizard, install _CS.Demo.Package-V1.1.zip_. This file is located in the Releases [section](https://github.com/Sitecore/sccs-demo/releases)
 
 * Once the Installation Wizard completes, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
@@ -79,4 +79,4 @@ The following provides details on how to install and configure the demo
 
 * Use Visual Studio's Web Publish functionality to deploy the necessary files to the Sitecore instance on disk
 
-* To streamline the install process of this code, item serialization has been removed from the solution. All Sitecore items require for the demo to work have been included in the Installation Package installed above
+* To streamline the install process of this code, item serialization has been removed from the solution. All Sitecore items required for the demo to work have been included in the Installation Package installed above
