@@ -53,7 +53,9 @@ The following provides details on how to install and configure the demo
 
 * Rebuild the follwing indexes: *sitecore_master_index*, *sitecore_web_index*, *commerce_products_master_index*
 
-##  Using the Demo Source
+##  Demo Source
+
+* Ensure that you've installed the package from the previous section
 
 * Download the source from _Releases_ [here](https://github.com/Sitecore/sccs-demo/releases)
 
