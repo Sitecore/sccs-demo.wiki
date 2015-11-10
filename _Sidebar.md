@@ -7,3 +7,9 @@
 [Demo Functionality](Demo-Functionality)
 
 [Known Issues](Known-Issues)
+
+## Issues
+
+[High-Priority](https://github.com/Sitecore/sccs-demo/issues?q=is%3Aopen+label%3Atype%3Afeature+label%3Apri%3Ahigh+is%3Aissue)
+
+[Normal-Priority](https://github.com/Sitecore/sccs-demo/issues?q=is%3Aopen+label%3Atype%3Afeature+is%3Aissue+label%3Apri%3Anormal)
