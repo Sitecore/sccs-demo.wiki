@@ -9,7 +9,7 @@ The following provides details on how to install and configure the demo
   + Sitecore Commerce Connect 8.0 rev. 150105
   + Sitecore Commerce Server Connect 8.0 rev. 8.0.211.0
   + Sitecore Merchandising Manager 8.0 rev. 8.0.216.0
-  + Sitecore Reference Storefront 8.0.122 (v1.0) [link](https://github.com/Sitecore/Reference-Storefront/releases/tag/8.0.122.0)
+  + Sitecore Reference Storefront 8.0.122.0 (v1.0) [link](https://github.com/Sitecore/Reference-Storefront/releases/tag/8.0.122.0)
 + MongoDB Database 2.6.x - [link](https://www.mongodb.org/downloads#previous)
 
 ## Prerequisite Steps
@@ -20,7 +20,7 @@ The following provides details on how to install and configure the demo
 
   - For details on installing and configuring Commerce Server, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
   
-* Install and configure the Reference Storefront
+* Install and configure the Reference Storefront (v1.0 only)
 
   - For details on installing and configuring the Reference Storefront, consult the __Sitecore Commerce Deployment guide__ located [here](https://dev.sitecore.net/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_8_powered_by_Commerce_Server__Update_1.aspx)
 
