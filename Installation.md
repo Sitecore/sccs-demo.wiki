@@ -9,6 +9,7 @@ The following provides details on how to install and configure the demo
   + Sitecore Commerce Connect 8.0 rev. 150105
   + Sitecore Commerce Server Connect 8.0 rev. 8.0.211.0
   + Sitecore Merchandising Manager 8.0 rev. 8.0.216.0
+  + Sitecore Reference Storefront 8.0.122 (v1.0) [link](https://github.com/Sitecore/Reference-Storefront/releases/tag/8.0.122.0)
 + MongoDB Database 2.6.x - [link](https://www.mongodb.org/downloads#previous)
 
 ## Prerequisite Steps
@@ -37,7 +38,7 @@ The following provides details on how to install and configure the demo
 
 * If you'd like to use the discount/promotions scenarios created for the demo, use [MarketingData.xml](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Marketing) and import using the command line tool located [here](https://github.com/Sitecore/sccs-demo/tree/master/CS/Database/Tools)
  
-* Using the Sitecore Installation Wizard, install _CS.Demo.Package-V1.1.zip_. This file is located in the Releases [section](https://github.com/Sitecore/sccs-demo/releases)
+* Using the Sitecore Installation Wizard, install _CS.Demo.Package-V1.2.zip_. This file is located in the Releases [section](https://github.com/Sitecore/sccs-demo/releases)
 
 * Once the Installation Wizard completes, ensure the Sitecore _Web.config_ contains the correct Commerce Server _sitename_. This _sitename_ would be the name you chose when running the PuP tool at the start:
 
