@@ -14,4 +14,4 @@
 
 [New Features (Normal)](https://github.com/Sitecore/sccs-demo/issues?q=is%3Aopen+is%3Aissue+label%3Apri-normal)
 
-[Bugs](https://github.com/Sitecore/sccs-demo/issues?q=is%3Aopen+is%3Aissue+label%3Atype%3Abug)
+[Bugs](https://github.com/Sitecore/sccs-demo/issues?q=is%3Aopen+is%3Aissue+label%3Atype-bug)
